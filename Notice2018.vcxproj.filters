@@ -1,0 +1,333 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="추가소스">
+      <UniqueIdentifier>{ce479e44-47ff-4a1b-a690-a34dbf28fc63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="추가소스\ImageProcessor">
+      <UniqueIdentifier>{0bd9a178-93fe-49b8-8439-7c033d0c0b35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="추가소스\UTG">
+      <UniqueIdentifier>{db3cc8df-7def-4d9a-8b56-a92b55a8526e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="추가소스\UTG\CellTypes">
+      <UniqueIdentifier>{d4febd86-6148-45b0-9f81-1ffbfa15fd9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="추가소스\UTG\Source">
+      <UniqueIdentifier>{a0e9ce9a-0f10-4c9b-9e14-b3b4909db1ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="추가소스\Data">
+      <UniqueIdentifier>{b9720b65-a0ea-41d5-bbc1-584a55560692}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="추가소스\Etc">
+      <UniqueIdentifier>{be50b2c4-2844-47cf-afa3-119f852e4fdb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="추가소스\HDdaVinci">
+      <UniqueIdentifier>{9314d3d9-01fc-4022-8f4d-829db2334b7a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Notice2018.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Notice2018Dlg.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="NoticeData.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="NoticeDataGrid.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="AliasDataGrid.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Notice2018.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Notice2018Dlg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="NoticeData.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="NoticeDataGrid.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="AliasDataGrid.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\Data\Guid.cpp">
+      <Filter>추가소스\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\Data\xData\ListTemplateGrid.cpp">
+      <Filter>추가소스\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\Data\xData\xData.cpp">
+      <Filter>추가소스\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\BtnST.cpp">
+      <Filter>추가소스\Etc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\Common.cpp">
+      <Filter>추가소스\Etc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\DIB.cpp">
+      <Filter>추가소스\Etc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\exlusion.cpp">
+      <Filter>추가소스\Etc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\Timedmsgbox.cpp">
+      <Filter>추가소스\Etc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\XStatusBar.cpp">
+      <Filter>추가소스\Etc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\HDdaVinci\VS_2017\HDdaVinci.cpp">
+      <Filter>추가소스\HDdaVinci</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\HDdaVinci\VS_2017\SuperInOutButton.cpp">
+      <Filter>추가소스\HDdaVinci</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\CGAlphaMixer.cpp">
+      <Filter>추가소스\ImageProcessor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\CGImageFile.cpp">
+      <Filter>추가소스\ImageProcessor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\CGImageProcessor.cpp">
+      <Filter>추가소스\ImageProcessor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\CPXFilePath.cpp">
+      <Filter>추가소스\ImageProcessor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\ImageImportDlg.cpp">
+      <Filter>추가소스\ImageProcessor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\ImagePreviewStatic.cpp">
+      <Filter>추가소스\ImageProcessor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\ImageStatic.cpp">
+      <Filter>추가소스\ImageProcessor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\PreviewFileDialog.cpp">
+      <Filter>추가소스\ImageProcessor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\PreviewStatic.cpp">
+      <Filter>추가소스\ImageProcessor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\Targa.cpp">
+      <Filter>추가소스\ImageProcessor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTafnt.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTAutoSize.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTbutn.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTDropGrid.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTdtp.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\ugctelps.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTExpand.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTLabeled.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTMail.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTMailSort.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTMarquee.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTmfnt.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTNote.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\ugctnotewnd.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTOutlookHeader.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTpie.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTpro1.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTprog.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTRado.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTsarw.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTsldr.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTSpin.cpp">
+      <Filter>추가소스\UTG\CellTypes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCBType.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCell.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCelTyp.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCnrBtn.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCTarrw.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCtrl.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGDLType.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGDrgDrp.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGDrwHnt.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGDtaSrc.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGEdit.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGEditBase.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugformat.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\uggdinfo.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGGrid.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGHint.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ughscrol.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugLstBox.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGMEdit.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGMemMan.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGMultiS.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugprint.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugptrlst.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugsidehd.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGStrOp.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugtab.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGTopHdg.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugvscrol.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGXPThemes.cpp">
+      <Filter>추가소스\UTG\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Notice2018.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\Notice2018.rc2">
+      <Filter>리소스 파일</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\Notice2018.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\CCHSB.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\ccrgb.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\PreviewButton.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Question.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,383 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug_UD|x64">
+      <Configuration>Debug_UD</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_x64|x64">
+      <Configuration>Debug_x64</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release_UD|x64">
+      <Configuration>Release_UD</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release_x64|x64">
+      <Configuration>Release_x64</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{550A4014-36E1-4899-9080-ABFC7540ECF0}</ProjectGuid>
+    <RootNamespace>Notice2018</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_x64|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_UD|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_x64|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_UD|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug_x64|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug_UD|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release_x64|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release_UD|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_x64|x64'">
+    <TargetName>$(ProjectName)D_x64</TargetName>
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>../Bin_x64/</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_UD|x64'">
+    <TargetName>$(ProjectName)D_UD</TargetName>
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>../Bin_UD/</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_x64|x64'">
+    <ExecutablePath>$(ExecutablePath)</ExecutablePath>
+    <IncludePath>$(IncludePath)</IncludePath>
+    <ReferencePath>$(ReferencePath)</ReferencePath>
+    <LibraryPath>$(LibraryPath)</LibraryPath>
+    <SourcePath>$(SourcePath)</SourcePath>
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>../Bin_x64/</OutDir>
+    <TargetName>$(ProjectName)_x64</TargetName>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_UD|x64'">
+    <ExecutablePath>$(ExecutablePath)</ExecutablePath>
+    <IncludePath>$(IncludePath)</IncludePath>
+    <ReferencePath>$(ReferencePath)</ReferencePath>
+    <LibraryPath>$(LibraryPath)</LibraryPath>
+    <SourcePath>$(SourcePath)</SourcePath>
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>../Bin_UD/</OutDir>
+    <TargetName>$(ProjectName)_UD</TargetName>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_x64|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;WIN64;_WIN64;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>
+      </SDLCheck>
+      <AdditionalIncludeDirectories>./;D:/Sports/Include_2021/UTG/Include;D:/Sports/Include_2021;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <OmitFramePointers>
+      </OmitFramePointers>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>-Zm256 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+      <AdditionalLibraryDirectories>D:\Sports\Include_2021\LibXL\lib64;D:\Sports\Include_2021\HDdaVinci\VS_2017\HD\x64\Lib;D:\Sports\Include_2021\ImageProcessor\CxImageFull\bin\VS2017\x64\lib\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>Winmm.lib;gdiplus.lib;Mpr.lib;Imm32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateMapFile>true</GenerateMapFile>
+      <UACExecutionLevel>HighestAvailable</UACExecutionLevel>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_UD|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_UHD_;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;WIN64;_WIN64;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>
+      </SDLCheck>
+      <AdditionalIncludeDirectories>./;D:/Sports/Include_2021/UTG/Include;D:/Sports/Include_2021;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <OmitFramePointers>
+      </OmitFramePointers>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>-Zm256 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+      <AdditionalLibraryDirectories>D:\Sports\Include_2021\LibXL\lib64;D:\Sports\Include_2021\HDdaVinci\VS_2017\UD\x64\Lib;D:\Sports\Include_2021\ImageProcessor\CxImageFull\bin\VS2017\x64\lib\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>Winmm.lib;gdiplus.lib;Mpr.lib;Imm32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateMapFile>true</GenerateMapFile>
+      <UACExecutionLevel>HighestAvailable</UACExecutionLevel>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_x64|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>
+      </FunctionLevelLinking>
+      <IntrinsicFunctions>false</IntrinsicFunctions>
+      <PreprocessorDefinitions>_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;WIN64;_WIN64;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>
+      </SDLCheck>
+      <AdditionalIncludeDirectories>./;D:/Sports/Include_2021/UTG/Include;D:/Sports/Include_2021;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OmitFramePointers>
+      </OmitFramePointers>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <AdditionalOptions>-Zm256 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+      <AdditionalLibraryDirectories>D:\Sports\Include_2021\HDdaVinci\VS_2017\HD\x64\Lib;D:\Sports\Include_2021\ImageProcessor\CxImageFull\bin\VS2017\x64\lib\Release;D:\Sports\Include_2021\Data\sData\SQLite\x64\lib;D:\Sports\Include_2021\LibXL\lib64;D:\Sports\Include_2021\Spread80\Lib\;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>Winmm.lib;gdiplus.lib;Mpr.lib;Imm32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>
+      </ImageHasSafeExceptionHandlers>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_UD|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>
+      </FunctionLevelLinking>
+      <IntrinsicFunctions>false</IntrinsicFunctions>
+      <PreprocessorDefinitions>_UHD_;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;WIN64;_WIN64;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>
+      </SDLCheck>
+      <AdditionalIncludeDirectories>./;D:/Sports/Include_2021/UTG/Include;D:/Sports/Include_2021;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OmitFramePointers>
+      </OmitFramePointers>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <AdditionalOptions>-Zm256 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+      <AdditionalLibraryDirectories>D:\Sports\Include_2021\HDdaVinci\VS_2017\UD\x64\Lib;D:\Sports\Include_2021\ImageProcessor\CxImageFull\bin\VS2017\x64\lib\Release;D:\Sports\Include_2021\Data\sData\SQLite\x64\lib;D:\Sports\Include_2021\LibXL\lib64;D:\Sports\Include_2021\Spread80\Lib\;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>Winmm.lib;gdiplus.lib;Mpr.lib;Imm32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>
+      </ImageHasSafeExceptionHandlers>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AliasDataGrid.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="Notice2018.h" />
+    <ClInclude Include="Notice2018Dlg.h" />
+    <ClInclude Include="NoticeData.h" />
+    <ClInclude Include="NoticeDataGrid.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="targetver.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Include_2021\Data\Guid.cpp" />
+    <ClCompile Include="..\..\Include_2021\Data\xData\ListTemplateGrid.cpp" />
+    <ClCompile Include="..\..\Include_2021\Data\xData\xData.cpp" />
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\BtnST.cpp" />
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\Common.cpp" />
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\DIB.cpp" />
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\exlusion.cpp" />
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\Timedmsgbox.cpp" />
+    <ClCompile Include="..\..\Include_2021\EtcCtrl\XStatusBar.cpp" />
+    <ClCompile Include="..\..\Include_2021\HDdaVinci\VS_2017\HDdaVinci.cpp" />
+    <ClCompile Include="..\..\Include_2021\HDdaVinci\VS_2017\SuperInOutButton.cpp" />
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\CGAlphaMixer.cpp" />
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\CGImageFile.cpp" />
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\CGImageProcessor.cpp" />
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\CPXFilePath.cpp" />
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\ImageImportDlg.cpp" />
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\ImagePreviewStatic.cpp" />
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\ImageStatic.cpp" />
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\PreviewFileDialog.cpp" />
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\PreviewStatic.cpp" />
+    <ClCompile Include="..\..\Include_2021\ImageProcessor\Targa.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTafnt.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTAutoSize.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTbutn.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTDropGrid.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTdtp.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\ugctelps.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTExpand.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTLabeled.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTMail.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTMailSort.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTMarquee.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTmfnt.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTNote.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\ugctnotewnd.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTOutlookHeader.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTpie.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTpro1.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTprog.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTRado.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTsarw.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTsldr.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\CellTypes\UGCTSpin.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCBType.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCell.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCelTyp.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCnrBtn.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCTarrw.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGCtrl.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGDLType.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGDrgDrp.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGDrwHnt.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGDtaSrc.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGEdit.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGEditBase.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugformat.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\uggdinfo.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGGrid.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGHint.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ughscrol.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugLstBox.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGMEdit.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGMemMan.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGMultiS.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugprint.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugptrlst.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugsidehd.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGStrOp.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugtab.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGTopHdg.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\ugvscrol.cpp" />
+    <ClCompile Include="..\..\Include_2021\UTG\Source\UGXPThemes.cpp" />
+    <ClCompile Include="AliasDataGrid.cpp" />
+    <ClCompile Include="Notice2018.cpp" />
+    <ClCompile Include="Notice2018Dlg.cpp" />
+    <ClCompile Include="NoticeData.cpp" />
+    <ClCompile Include="NoticeDataGrid.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release_x64|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release_UD|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release_x64|x64'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release_UD|x64'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug_x64|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug_UD|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Notice2018.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\Notice2018.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\CCHSB.bmp" />
+    <Image Include="res\ccrgb.bmp" />
+    <Image Include="res\Notice2018.ico" />
+    <Image Include="res\PreviewButton.bmp" />
+    <Image Include="res\Question.bmp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="Notice2018.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

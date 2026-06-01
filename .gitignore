@@ -1,0 +1,40 @@
+# Visual Studio cache / build artifacts
+.vs/
+[Bb]in/
+[Oo]bj/
+x64/
+[Rr]elease/
+[Rr]elease_x64/
+[Dd]ebug/
+[Dd]ebug_UD/
+
+# Compiled / intermediate files
+*.obj
+*.tlog
+*.pdb
+*.pch
+*.ipch
+*.ilk
+*.idb
+*.exp
+*.lib
+*.res
+*.recipe
+*.lastbuildstate
+*.log
+*.cache
+*.FileListAbsolute.txt
+
+# Visual Studio resource editor cache
+*.aps
+
+# Backups
+*.bak
+*.bak.*
+Notice2018Dlg.cpp.bak.*
+*.20260530_*
+*.20260531
+
+# OS
+Thumbs.db
+desktop.ini
